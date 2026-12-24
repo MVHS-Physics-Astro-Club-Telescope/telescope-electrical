@@ -13,7 +13,7 @@
 		(comment 2 "Pi signals in on the left, buffered driver lines out on the right.")
 	)
 	(lib_symbols
-(symbol "74xGxx:74LVC2G17"
+		(symbol "74xGxx:74LVC2G17"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -295,7 +295,7 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "Jumper:SolderJumper_3_Bridged12"
+		(symbol "Jumper:SolderJumper_3_Bridged12"
 		(pin_names
 			(offset 0)
 			(hide yes)
@@ -2390,8 +2390,147 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-	(text "HAT SIGNALS  (owner: Ibrahim). This file is yours. Draw between the labels: left = from the Pi, right = out to the drivers.\nDon't rename or delete a label. They match the pins on the root page. Ask Eeshan if you need a new one.\n\nWHAT GOES ON THIS SHEET (full pin numbers: the notes on the Pi header sheet and README.md)\n  1. Buffer U301 (74ACT244). Wire it by PIN NUMBER from the table in README.md, not by pin name: KiCad's symbol\n      names the channels 1A0-1A3 / 2A0-2A3 and runs the 2-side in the opposite order from TI's datasheet.\n      In -> out: ALT PUL 2->18, DIR 4->16, ENA 6->14.  AZ PUL 11->9, DIR 13->7, ENA 15->5.  Spare inputs 8 and 17 to GND.\n      1OE (1) + 2OE (19) = BUF_OE_N with a 10k pull-up to +3V3.  VCC (20) = +5V with a 100 nF cap to GND (10).\n  2. J301 / J302 (ALT / AZ driver terminals: 5V / PUL- / DIR- / ENA-) are placed already, because they anchor the cable\n      to the power sheet. U301 reaches them through the *_DRV_* labels.\n  3. Limit switches: a connector per switch, 10k pull-up to +3V3 and 100 nF to GND on each line. Switch NC contact goes to GND.\n  4. Encoders: connector spots only (nothing bought yet). The Pi takes 3.3V max.\n  5. Give every part a footprint. Inspect > Electrical Rules Checker: 0 errors before you open a pull request."
+	(text "HAT SIGNALS (owner: Ibrahim)\nU301: wired by pin number. KiCad's pin names don't match TI's datasheet.\nLimit switches: NC contact to GND, 10k pull-up to +3V3, 100 nF to GND.\nEncoders: 3.3 V max into the Pi."
 		(exclude_from_sim no)
 		(at 25.4 22.86 0)
 		(effects
@@ -3126,7 +3265,6 @@
 		)
 		(uuid "e7e854db-c312-4b52-b9f0-4b43c9e5eb84")
 	)
-
 	(wire
 		(pts
 			(xy 72.39 140.97) (xy 93.98 140.97)
@@ -3314,7 +3452,6 @@
 		)
 		(uuid "4500fdd3-d5ce-442e-90e2-bde3745b0332")
 	)
-	
 	(label "ALT_DRV_PUL"
 		(at 128.27 76.2 0)
 		(effects
@@ -3367,8 +3504,6 @@
 		)
 		(uuid "62f1226e-a840-575f-8982-57741a74c299")
 	)
-	
-	
 	(hierarchical_label "ALT_DRV_PUL"
 		(shape output)
 		(at 172.72 81.28 180)
@@ -3423,7 +3558,6 @@
 		)
 		(uuid "a528941f-d03b-490d-8762-cde14e45eaea")
 	)
-	
 	(hierarchical_label "AZ_PUL"
 		(shape input)
 		(at 86.36 93.98 180)
@@ -3978,7 +4112,6 @@
 			)
 		)
 	)
-	
 	(symbol
 		(lib_id "74xx:74HC244")
 		(at 110.49 88.9 0)
@@ -5572,7 +5705,6 @@
 			)
 		)
 	)
-	
 	(symbol
 		(lib_id "power:+5V")
 		(at 113.03 53.34 270)
@@ -7273,7 +7405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e284618-555c-4dd9-8226-5e0f009d9aa1")
-		(property "Reference" "#PWR0401"
+		(property "Reference" "#PWR0329"
 			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7322,7 +7454,7 @@
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
-					(reference "#PWR0401")
+					(reference "#PWR0329")
 					(unit 1)
 				)
 			)
@@ -7349,7 +7481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7d465fd-d9b8-4e0c-aab2-1ff287247a41")
-		(property "Reference" "#PWR0402"
+		(property "Reference" "#PWR0330"
 			(at 243.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7398,7 +7530,7 @@
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
-					(reference "#PWR0402")
+					(reference "#PWR0330")
 					(unit 1)
 				)
 			)
@@ -8376,7 +8508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8595d7f-be16-47c5-8a99-490bcdad62c9")
-		(property "Reference" "#PWR0403"
+		(property "Reference" "#PWR0331"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8425,7 +8557,7 @@
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
-					(reference "#PWR0403")
+					(reference "#PWR0331")
 					(unit 1)
 				)
 			)
@@ -8442,7 +8574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "934514c4-e222-4a38-8918-5975b002b073")
-		(property "Reference" "#PWR0404"
+		(property "Reference" "#PWR0332"
 			(at 233.68 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8491,7 +8623,7 @@
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
-					(reference "#PWR0404")
+					(reference "#PWR0332")
 					(unit 1)
 				)
 			)
@@ -8689,7 +8821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb02fb52-6ae6-4212-a12c-59d9385b97e7")
-		(property "Reference" "#PWR0405"
+		(property "Reference" "#PWR0333"
 			(at 264.16 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8738,7 +8870,7 @@
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
-					(reference "#PWR0405")
+					(reference "#PWR0333")
 					(unit 1)
 				)
 			)
@@ -8755,7 +8887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73bb0c89-b6a4-41f3-ac88-25ec86346b47")
-		(property "Reference" "#PWR0406"
+		(property "Reference" "#PWR0334"
 			(at 264.16 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8804,7 +8936,7 @@
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
-					(reference "#PWR0406")
+					(reference "#PWR0334")
 					(unit 1)
 				)
 			)
@@ -8920,10 +9052,343 @@
 		)
 		(uuid "f00c30f1-aff5-442d-81f7-9386d865dfa4")
 	)
+	(text "J310: cable to the INA260 current sensor (A401, power sheet)."
+		(exclude_from_sim no)
+		(at 149.86 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6da3ab14-2183-4326-b0e6-4068fb694646")
+	)
+	(wire
+		(pts
+			(xy 181.61 59.69) (xy 166.37 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03d2cdb9-e18c-47fa-b2b3-4d86dd00813e")
+	)
+	(wire
+		(pts
+			(xy 181.61 57.15) (xy 166.37 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b00ba73-8b23-43ef-ab3c-1e6534e7d41b")
+	)
+	(wire
+		(pts
+			(xy 181.61 54.61) (xy 176.53 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d8eb98e-5be4-4732-ac14-7b97b188db12")
+	)
+	(wire
+		(pts
+			(xy 176.53 54.61) (xy 176.53 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cbce1d7-b1ea-454c-bbb9-fa4ae28e34ea")
+	)
+	(wire
+		(pts
+			(xy 176.53 62.23) (xy 176.53 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49a29456-997c-4030-929b-aac9cd0ec995")
+	)
+	(wire
+		(pts
+			(xy 181.61 62.23) (xy 176.53 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdcdfdcf-1497-40d7-969e-9b33d90baef7")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 166.37 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6989ffbc-0d18-4d7f-8d65-4c7b00361eaf")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 166.37 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7a0d32e-a334-41a4-8bbf-917445de7c88")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 186.69 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "371a092c-d452-45ab-a690-a967ff68a403")
+		(property "Reference" "J310"
+			(at 189.23 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INA260 I2C"
+			(at 189.23 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 186.69 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2C cable to the INA260 current sensor (A401, power sheet): 1 3V3, 2 SDA, 3 SCL, 4 GND"
+			(at 186.69 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ad48e02-63cd-4f35-a49e-3243e91cbc7e")
+		)
+		(pin "2"
+			(uuid "fc16253e-c5e7-441b-b44c-4d85c0c12e4f")
+		)
+		(pin "3"
+			(uuid "5b055ed4-65d8-44ae-8323-6c071b161a49")
+		)
+		(pin "4"
+			(uuid "0d802e25-9b0a-41b0-8a9d-b1b3d043e505")
+		)
+		(instances
+			(project "mv-telescope-hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
+					(reference "J310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 176.53 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "632288b9-b638-47bc-864a-accb4cb7bfde")
+		(property "Reference" "#PWR0328"
+			(at 176.53 59.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 176.53 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e412f9b-83d7-4150-a08d-e10d85db36df")
+		)
+		(instances
+			(project "mv-telescope-hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
+					(reference "#PWR0328")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 176.53 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7eeae1fd-8738-4693-a4f7-56fdd404f5f4")
+		(property "Reference" "#PWR0327"
+			(at 176.53 47.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 176.53 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 176.53 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c791957-4451-42f7-82f1-318f86824897")
+		)
+		(instances
+			(project "mv-telescope-hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/cd8c5009-5c87-57e7-8895-17531f23ebe5"
+					(reference "#PWR0327")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

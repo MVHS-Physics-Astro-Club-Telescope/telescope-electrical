@@ -262,7 +262,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -702,16 +702,16 @@
       {
         "filename": "mv-telescope-hat.kicad_sch",
         "name": "mv-telescope-hat",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG4,#PWR5-7,#PWR201-202,J201",
     "variants": []
   },
   "sheets": [
     [
       "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55",
-      "Root"
+      "mv-telescope-hat"
     ],
     [
       "82e8228b-8035-5ba1-9d1c-f5fda53854cf",
