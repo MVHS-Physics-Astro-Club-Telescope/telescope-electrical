@@ -69,6 +69,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 96.52) (xy 104.14 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b2b739c-6167-41d8-88d5-3e6a31577158")
+	)
+	(wire
+		(pts
 			(xy 182.88 63.5) (xy 195.58 63.5)
 		)
 		(stroke
@@ -76,6 +86,16 @@
 			(type default)
 		)
 		(uuid "0cff3a0d-b1dc-57d0-8df2-83835ad4e53e")
+	)
+	(wire
+		(pts
+			(xy 66.04 101.6) (xy 95.25 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18c2f70c-5ee0-48f5-abe8-4807f94b6090")
 	)
 	(wire
 		(pts
@@ -126,6 +146,16 @@
 			(type default)
 		)
 		(uuid "36b8ee40-b200-5595-875a-6cd0d170f50d")
+	)
+	(wire
+		(pts
+			(xy 95.25 101.6) (xy 95.25 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49c236af-efc8-490c-91d0-fe9b0087064e")
 	)
 	(wire
 		(pts
@@ -906,6 +936,16 @@
 				(justify right)
 			)
 		)
+		(pin "LED_TOGGLE" output
+			(at 66.04 101.6 0)
+			(uuid "5af108a2-6a54-4c24-a4c2-0b46ba31a101")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "mv-telescope-hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
@@ -1343,6 +1383,16 @@
 		(pin "I2C_SCL" input
 			(at 139.7 99.06 270)
 			(uuid "5682748a-bb58-4303-983c-d7b3d2a0b8cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_TOGGLE" output
+			(at 104.14 96.52 180)
+			(uuid "43447b4a-41a5-4b8f-9e3a-36d41e5bfbca")
 			(effects
 				(font
 					(size 1.27 1.27)
