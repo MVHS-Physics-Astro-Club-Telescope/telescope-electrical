@@ -541,7 +541,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.5,
@@ -705,7 +704,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "#FLG4,#PWR5-7,#PWR201-202,J201",
+    "used_designators": "#FLG4,#PWR5-19,#PWR201-202,#PWR335-337,D1,D301-304,J201,Q1-3,R1,R310-317",
     "variants": []
   },
   "sheets": [
