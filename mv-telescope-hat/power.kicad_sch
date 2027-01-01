@@ -9,8 +9,6 @@
 		(date "2026-11-22")
 		(rev "v1")
 		(company "MV Astronomy")
-		(comment 1 "Owner: Eeshan for now (open to a new member).")
-		(comment 2 "Off-board wiring: excluded from the PCB.")
 	)
 	(lib_symbols
 		(symbol "Device:Battery"
