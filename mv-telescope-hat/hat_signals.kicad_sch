@@ -9,8 +9,6 @@
 		(date "2026-11-06")
 		(rev "v0")
 		(company "MV Astronomy")
-		(comment 1 "Owner: Eeshan.")
-		(comment 2 "Pi signals in on the left, buffered driver lines out on the right.")
 	)
 	(lib_symbols
 		(symbol "74xGxx:74LVC2G17"
@@ -3046,18 +3044,17 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "U302, U303: 74LVC2G17 dual Schmitt buffer, powered at 3.3 V"
+	(text "Level shifters. 5v and 3.3v option"
 		(exclude_from_sim no)
-		(at 215.9 33.02 0)
+		(at 232.918 33.274 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
 		)
-		(uuid "1c286886-8d39-403f-9675-d433dd03f2ef")
+		(uuid "0be61ce4-0e73-4b6f-ab25-2a4804d7748c")
 	)
-	(text "HAT SIGNALS (owner: Eeshan)\nU301: wired by pin number. KiCad's pin names don't match TI's datasheet.\nLimit switches: NC contact to GND, 10k pull-up to +3V3, 100 nF to GND.\nEncoders: 3.3 V max into the Pi."
+	(text ""
 		(exclude_from_sim no)
 		(at 25.4 22.86 0)
 		(effects
@@ -3068,38 +3065,35 @@
 		)
 		(uuid "27755842-afe9-59c6-a800-ef281865158d")
 	)
-	(text "JP301: pads 1-2 = 3.3 V encoders (default), 2-3 = 5 V"
+	(text "Light to see if motors are on"
 		(exclude_from_sim no)
-		(at 215.9 29.21 0)
+		(at 170.942 108.204 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
 		)
-		(uuid "325b90f2-41b9-4f15-976b-7155aecd1c47")
+		(uuid "403c0495-072a-4ee6-bfdf-db687279b140")
 	)
-	(text "J310: cable to the INA260 current sensor (A401, power sheet)."
+	(text "Buffer chip"
 		(exclude_from_sim no)
-		(at 149.86 43.18 0)
+		(at 113.03 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
 		)
-		(uuid "6da3ab14-2183-4326-b0e6-4068fb694646")
+		(uuid "9ac15847-76d2-46d1-bf22-d4ae8f87d4ba")
 	)
-	(text "ENCODER LEVEL SHIFTER: 3.3 or 5 V encoders in, 3.3 V out"
+	(text "Light for 5v and 3.3v"
 		(exclude_from_sim no)
-		(at 215.9 25.4 0)
+		(at 188.722 125.222 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
 		)
-		(uuid "cd55bb7b-8fe8-4ed0-9afb-2d2ad07e1b7b")
+		(uuid "deb2a1c4-f4d8-4c6f-978e-85e66f8dcf05")
 	)
 	(junction
 		(at 142.24 134.62)

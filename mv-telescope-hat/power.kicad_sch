@@ -3663,17 +3663,6 @@
 		)
 		(uuid "8d815d09-1531-5ff5-b21a-b293dd94cf71")
 	)
-	(text "BOTH DRIVERS: S2 → 5V, SW5-8 → 25600 steps/rev.\nSW1-3 (current): from the motor pick."
-		(exclude_from_sim no)
-		(at 279.4 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "9dc09eb9-4d85-59e1-b291-c76da9537853")
-	)
 	(text "POWER AND DRIVERS"
 		(exclude_from_sim no)
 		(at 20.32 15.24 0)
@@ -3707,17 +3696,6 @@
 			(justify left top)
 		)
 		(uuid "ce10fde1-33ea-5037-813b-e093227b3c76")
-	)
-	(text "NOTES\nF401 within 7 in of battery +. Charge with SW401 OFF.\nNever turn PPBA hub port 1 off: it powers the Pi.\n24V_RTN is not GND. Each driver gets its own wires from PS401.\nOPEN: motors, dew heater model, mirror fan, surge protection."
-		(exclude_from_sim no)
-		(at 20.32 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "f9ab369a-71a7-504a-b40c-0e7d6a5c5c0f")
 	)
 	(junction
 		(at 205.74 83.82)

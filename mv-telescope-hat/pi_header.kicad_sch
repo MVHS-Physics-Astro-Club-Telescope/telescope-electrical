@@ -9,8 +9,6 @@
 		(date "2026-11-22")
 		(rev "pin map v1.1")
 		(company "MV Astronomy")
-		(comment 1 "Owner: Eeshan. The labels on J1 are the pin map.")
-		(comment 2 "Each label is a hierarchical label: the root sheet wires it to the HAT signals sheet.")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x20_Odd_Even"
@@ -2171,17 +2169,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "PIN MAP v1.1 (Pi 4, BCM GPIO numbers)\nPUL (GPIO12, GPIO13 = hardware PWM): idles HIGH, steps on HIGH → LOW, each ≥ 2.5 µs. Set DIR ≥ 5 µs before.\nENA: LOW = driver off. BUF_OE_N: HIGH at boot = no steps. Set PUL, DIR, ENA first, then set it LOW.\nLimit switches: LOW = OK, HIGH = hit or broken wire → stop that axis.\nINA260: I2C address 0x40.\nLeft free: pins 27/28 (HAT ID EEPROM), GPIO14/15 (UART), GPIO7-11 (SPI)."
-		(exclude_from_sim no)
-		(at 118.11 22.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "aa2334d7-3c86-4d61-85c8-e525f6654bd7")
 	)
 	(junction
 		(at 76.2 27.94)
